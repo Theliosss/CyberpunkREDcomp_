@@ -1,4 +1,6 @@
 ---
+import Navigation from '../components/Navigation.astro';
+import '../styles/global.css';
 const pageTitle = "My Astro Learning Blog";
 ---
 <html lang="en">
@@ -10,9 +12,7 @@ const pageTitle = "My Astro Learning Blog";
 		<meta name="generator" content={Astro.generator} />
 		<title>{pageTitle}</title>
 	</head>
-	<a href="/" style="margin-right: 10px;">Home</a>
-    <a href="/about/" style="margin-right: 10px;">About</a>
-    <a href="/blog/" style="margin-right: 10px;">Blog</a>
+	<Navigation />
 	<body>
 		  <h1>{pageTitle}</h1>
   <p>This is where I will post about my journey learning Astro.</p>
